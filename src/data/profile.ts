@@ -33,7 +33,7 @@ export const profile: Profile = {
         lately: { label: 'Lately', text: 'AI voice agents + MCP' },
     },
     cvHref: '/cv.pdf',
-    labels: { present: 'Present', now: 'Now', viewCode: 'View on GitHub', viewLive: 'Live site' },
+    labels: { present: 'Present', now: 'Now', viewCode: 'GitHub', viewLive: 'Live site' },
     jobs: [
         {
             company: 'Burgan Bank',

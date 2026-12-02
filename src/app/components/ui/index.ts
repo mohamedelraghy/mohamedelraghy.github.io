@@ -1,4 +1,5 @@
 export * from './DrawLine';
+export * from './ProjectLinkButton';
 export * from './Reveal';
 export * from './SectionLabel';
 export * from './TechChips';

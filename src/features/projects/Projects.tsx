@@ -1,6 +1,6 @@
 import Box from '@mui/material/Box';
 
-import { DrawLine, Reveal, SectionLabel, TechChips, Tile, tileGridGap, UnderlineLink } from '@/app/components';
+import { DrawLine, ProjectLinkButton, Reveal, SectionLabel, TechChips, Tile, tileGridGap } from '@/app/components';
 import { STAGGER_SECONDS } from '@/app/theme';
 import { profile } from '@/data';
 
@@ -47,16 +47,16 @@ export const Projects = () => {
                             </Box>
                             <TechChips items={project.tech} />
                             {(project.repoHref || project.liveHref) && (
-                                <Box sx={{ fontSize: '14px', display: 'flex', flexWrap: 'wrap', gap: '20px' }}>
+                                <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '4px' }}>
                                     {project.liveHref && (
-                                        <UnderlineLink href={project.liveHref} external>
+                                        <ProjectLinkButton href={project.liveHref} variant="live">
                                             {labels.viewLive}
-                                        </UnderlineLink>
+                                        </ProjectLinkButton>
                                     )}
                                     {project.repoHref && (
-                                        <UnderlineLink href={project.repoHref} external>
+                                        <ProjectLinkButton href={project.repoHref} variant="code">
                                             {labels.viewCode}
-                                        </UnderlineLink>
+                                        </ProjectLinkButton>
                                     )}
                                 </Box>
                             )}
