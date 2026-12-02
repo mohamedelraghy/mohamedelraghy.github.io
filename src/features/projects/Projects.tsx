@@ -33,15 +33,31 @@ export const Projects = () => {
                             <Box component="h3" sx={{ margin: 0, fontSize: '18px', fontWeight: 700, overflowWrap: 'anywhere' }}>
                                 {project.name}
                             </Box>
-                            <Box component="p" sx={{ margin: 0, fontSize: '14px', lineHeight: 1.55, overflowWrap: 'anywhere' }}>
+                            {/* flexGrow pushes the chips and links to the bottom, so they line up across cards in a row */}
+                            <Box component="p" sx={
+                                { 
+                                    margin: 0, 
+                                    flexGrow: 1, 
+                                    fontSize: '14px', 
+                                    lineHeight: 1.55, 
+                                    overflowWrap: 'anywhere' 
+                                }
+                            }>
                                 {project.description}
                             </Box>
                             <TechChips items={project.tech} />
-                            {project.href && (
-                                <Box sx={{ fontSize: '14px' }}>
-                                    <UnderlineLink href={project.href} external>
-                                        {labels.viewProject}
-                                    </UnderlineLink>
+                            {(project.repoHref || project.liveHref) && (
+                                <Box sx={{ fontSize: '14px', display: 'flex', flexWrap: 'wrap', gap: '20px' }}>
+                                    {project.liveHref && (
+                                        <UnderlineLink href={project.liveHref} external>
+                                            {labels.viewLive}
+                                        </UnderlineLink>
+                                    )}
+                                    {project.repoHref && (
+                                        <UnderlineLink href={project.repoHref} external>
+                                            {labels.viewCode}
+                                        </UnderlineLink>
+                                    )}
                                 </Box>
                             )}
                         </Tile>

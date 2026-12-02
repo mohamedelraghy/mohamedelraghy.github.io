@@ -10,7 +10,13 @@ export type Job = {
     summary: string;
     tech: string[];
 };
-export type Project = { name: string; description: string; tech: string[]; href?: string };
+export type Project = {
+    name: string;
+    description: string;
+    tech: string[];
+    repoHref?: string; // source code, e.g. the GitHub repo
+    liveHref?: string; // running production site, if one exists
+};
 export type SkillGroup = { group: string; items: string[] };
 export type Education = { school: string; degree: string; years: string };
 export type Achievement = { title: string; detail: string };
@@ -30,7 +36,7 @@ export type Profile = {
         lately: { label: string; text: string };
     };
     cvHref: string;
-    labels: { present: string; now: string; viewProject: string };
+    labels: { present: string; now: string; viewCode: string; viewLive: string };
     jobs: Job[];
     projects: Project[];
     skills: SkillGroup[];

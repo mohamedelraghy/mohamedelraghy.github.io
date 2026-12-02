@@ -32,9 +32,8 @@ export const profile: Profile = {
         nowAt: { label: 'Now at', text: 'Burgan Bank' },
         lately: { label: 'Lately', text: 'AI voice agents + MCP' },
     },
-    // TODO: add public/cv.pdf
     cvHref: '/cv.pdf',
-    labels: { present: 'Present', now: 'Now', viewProject: 'View on GitHub' },
+    labels: { present: 'Present', now: 'Now', viewCode: 'View on GitHub', viewLive: 'Live site' },
     jobs: [
         {
             company: 'Burgan Bank',
@@ -68,32 +67,40 @@ export const profile: Profile = {
         },
     ],
     projects: [
-        // TODO: add href (GitHub URL) once known
+        {
+            name: 'ConnectX',
+            description:
+                'AI voice agents and clinical AI for Saudi businesses and healthcare teams. I built the back end of the medical intake voice agent, with a custom MCP server as its memory so it recognizes returning patients.',
+            tech: ['Vapi AI', 'MCP', 'n8n'],
+            liveHref: 'https://connectai.sa/',
+        },
         {
             name: 'uptime-monitoring',
             description:
                 'RESTful API that lets authenticated users monitor URLs and get uptime reports: availability, average response time, and total uptime/downtime.',
             tech: ['Node.js'],
+            repoHref: 'https://github.com/mohamedelraghy/uptime-monitoring',
         },
-        // TODO: add href (GitHub URL) once known
         {
             name: 'Book Shop',
             description:
                 'Online bookshop where users browse, buy, and manage book orders, with a server-rendered UI (EJS) and a Mongoose-modelled database.',
             tech: ['JavaScript', 'Node.js', 'Express', 'MongoDB', 'JWT', 'Nodemailer', 'Stripe'],
+            repoHref: 'https://github.com/mohamedelraghy/bookShop',
         },
-        // TODO: add href (GitHub URL) once known
         {
             name: 'DN Wallet (graduation project, graded Excellent)',
             description:
                 'Back end of a decentralized wallet (web and mobile) for easy, secure payments, with user authentication and authorization.',
             tech: ['TypeScript', 'Node.js', 'Express', 'MongoDB', 'JWT', 'Nodemailer'],
+            repoHref: 'https://github.com/mohamedelraghy/DN-Wallet-api',
         },
         {
             name: 'elraghy.dev',
             description: 'This portfolio. Built with React, TypeScript, and MUI, deployed to GitHub Pages.',
             tech: ['React', 'TypeScript', 'Vite', 'MUI', 'GitHub Actions'],
-            href: 'https://github.com/mohamedelraghy/mohamedelraghy.github.io',
+            repoHref: 'https://github.com/mohamedelraghy/mohamedelraghy.github.io',
+            liveHref: 'https://mohamedelraghy.github.io/',
         },
     ],
     skills: [
